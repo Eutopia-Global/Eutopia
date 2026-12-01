@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Belongers on Giving Tuesday — Eutopia</title>
+<meta name="description" content="On Giving Tuesday, a reflection on being a 'Belonger' in Hudson and Columbia County — and the local causes we support close to home." />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Belongers on Giving Tuesday" />
+<meta property="og:description" content="On Giving Tuesday, a reflection on being a 'Belonger' in Hudson and Columbia County — and the local causes we support close to home." />
+<meta property="og:url" content="https://eutopia.global/blog/belongers-giving-tuesday/" />
+<meta property="og:image" content="https://eutopia.global/blog/belongers-giving-tuesday/sailboat.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Belongers on Giving Tuesday" />
+<meta name="twitter:description" content="On Giving Tuesday, a reflection on being a 'Belonger' in Hudson and Columbia County — and the local causes we support close to home." />
+<meta name="twitter:image" content="https://eutopia.global/blog/belongers-giving-tuesday/sailboat.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../styles.css?v=13" />
+<link rel="stylesheet" href="../blog.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="../../index.html"><span class="mark" aria-hidden="true"></span>Eutopia</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav">
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+    <nav class="nav-links" id="primary-nav" aria-label="Primary">
+      <a href="../../index.html#projects">Initiatives</a>
+      <a href="../../index.html#philosophy">Philosophy</a>
+      <a href="../index.html">Blog</a>
+      <a href="../../about/">About</a>
+      <a href="../../press/">Press</a>
+      <a href="../../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <article class="post">
+    <div class="wrap">
+      <a class="back-link" href="../index.html">← All posts</a>
+
+      <header class="post-header">
+        <p class="post-eyebrow">The Eutopia blog</p>
+        <h1>Belongers on Giving Tuesday</h1>
+        <p class="post-byline">December 1, 2026 · Gigi</p>
+      </header>
+
+      <div class="post-body">
+        <img class="post-hero" src="sailboat.jpg" alt="A sailboat under a rainbow spinnaker on the open ocean" style="max-width:560px;margin:0 auto 28px;display:block" />
+        <p>"One hand for yourself, one hand for the boat." It's a sailing expression I learned; it means you always keep one hand on the boat to steady yourself and use the other hand to help with whatever on the boat needs helping. To be clear, I'm not a sailor, and I've never been particularly helpful on a boat. But the expression still stands.</p>
+
+        <p>I think about those two hands in everyday life: one for our family, the other for our community. Albert and I support a number of causes in Hudson and the surrounding Columbia County, where we are "Belongers." (I picked up that term years ago standing in the immigration line at the Tortola airport in the British Virgin Islands. The fast line was for Belongers. We were stuck in the Visitors' line.)</p>
+
+        <p>The hand for the boat is about supporting causes in our own community, and we don't need to look far. We support the <a href="https://columbialand.org/" target="_blank" rel="noopener">Columbia Land Conservancy</a>, <a href="https://greaterhudsonpromise.org/" target="_blank" rel="noopener">Greater Hudson Promise Neighborhood</a>, <a href="https://kitesnest.org/" target="_blank" rel="noopener">Kite's Nest</a>, <a href="https://www.sanctuarycolumbiacounty.org/" target="_blank" rel="noopener">Columbia County Sanctuary Movement</a>, <a href="https://www.createcouncil.org/" target="_blank" rel="noopener">CREATE Council on the Arts</a>, <a href="https://www.hudsonyouth.org/" target="_blank" rel="noopener">Friends of Hudson Youth</a>, <a href="https://www.artomi.org/" target="_blank" rel="noopener">Art Omi</a>, the <a href="https://hudsonarealibrary.org/" target="_blank" rel="noopener">Hudson Area Library</a>, PS21, <a href="https://basilicahudson.org/" target="_blank" rel="noopener">Basilica Hudson</a>, and of course <a href="https://www.sparkofhudson.org/end-of-year-fundraiser" target="_blank" rel="noopener">The Spark of Hudson</a>, which provides free space and programming to dozens of local organizations and thousands of Belongers.</p>
+
+        <p>It's Giving Tuesday. Where are you a Belonger? Which local causes can you give to? Just remember: one hand for yourself, one hand for the boat.</p>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer id="contact">
+  <div class="wrap foot-inner">
+    <a class="brand" href="../../index.html"><span class="mark" aria-hidden="true"></span>Eutopia</a>
+    <p class="foot-meta">Contact: <a href="mailto:info@eutopia.global">info@eutopia.global</a></p>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var toggle = document.querySelector('.nav-toggle');
+    var links = document.getElementById('primary-nav');
+    if(toggle && links){
+      var setOpen = function(open){
+        links.classList.toggle('open', open);
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      };
+      toggle.addEventListener('click', function(){
+        setOpen(!links.classList.contains('open'));
+      });
+      links.addEventListener('click', function(e){
+        if(e.target.tagName === 'A') setOpen(false);
+      });
+    }
+  })();
+</script>
+</body>
+</html>
